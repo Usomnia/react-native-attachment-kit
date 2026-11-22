@@ -1058,6 +1058,10 @@ public struct ViewerSocialActionsConfig {
   @_Concurrency.MainActor @preconcurrency public init(config: RNAttachmentKit.ViewerSocialActionsConfig)
   @_Concurrency.MainActor @preconcurrency @objc required dynamic public init?(coder: Foundation.NSCoder)
   @_Concurrency.MainActor @preconcurrency @objc override final public func traitCollectionDidChange(_ previousTraitCollection: UIKit.UITraitCollection?)
+  @_Concurrency.MainActor @preconcurrency final public var isCommentSending: Swift.Bool {
+    get
+  }
+  @_Concurrency.MainActor @preconcurrency final public func setCommentSending(_ sending: Swift.Bool, animated: Swift.Bool = true)
   @_Concurrency.MainActor @preconcurrency final public func update(liked: Swift.Bool?, likeCount: Swift.Int?, commentCount: Swift.Int?, bookmarked: Swift.Bool?)
   @objc deinit
 }

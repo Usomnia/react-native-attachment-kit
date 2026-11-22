@@ -172,8 +172,8 @@ class RNAttachmentKitModule(reactContext: ReactApplicationContext) :
             "galleryClose" to 250,
             "editorOpen" to 250,
             "editorClose" to 200,
-            "viewerOpen" to 370,
-            "viewerClose" to 370
+            "viewerOpen" to 250,
+            "viewerClose" to 200
         )
     }
 
@@ -190,8 +190,8 @@ class RNAttachmentKitModule(reactContext: ReactApplicationContext) :
             putInt("galleryClose", defaultAnimationConfig["galleryClose"] ?: 250)
             putInt("editorOpen", defaultAnimationConfig["editorOpen"] ?: 250)
             putInt("editorClose", defaultAnimationConfig["editorClose"] ?: 200)
-            putInt("viewerOpen", defaultAnimationConfig["viewerOpen"] ?: 370)
-            putInt("viewerClose", defaultAnimationConfig["viewerClose"] ?: 370)
+            putInt("viewerOpen", defaultAnimationConfig["viewerOpen"] ?: 250)
+            putInt("viewerClose", defaultAnimationConfig["viewerClose"] ?: 200)
         }
         promise.resolve(config)
     }
@@ -714,8 +714,8 @@ class RNAttachmentKitModule(reactContext: ReactApplicationContext) :
         TurboImagePickerConfig.languageCode = viewerLanguageCode
         TurboImagePickerConfig.updateAppearance(if (options.hasKey("appearance")) options.getString("appearance") else null)
         
-        val openDuration = if (options.hasKey("openDuration")) options.getInt("openDuration") else defaultAnimationConfig["viewerOpen"] ?: 370
-        val closeDuration = if (options.hasKey("closeDuration")) options.getInt("closeDuration") else defaultAnimationConfig["viewerClose"] ?: 370
+        val openDuration = if (options.hasKey("openDuration")) options.getInt("openDuration") else defaultAnimationConfig["viewerOpen"] ?: 250
+        val closeDuration = if (options.hasKey("closeDuration")) options.getInt("closeDuration") else defaultAnimationConfig["viewerClose"] ?: 200
 
         var startX = -1f
         var startY = -1f

@@ -63833,196 +63833,196 @@
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/CameraPreviewView.swift",
       "kind": "StringLiteral",
-      "offset": 9599,
+      "offset": 10659,
       "length": 27,
       "value": "\"RNAttachmentKitEditorPeek\""
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/CameraPreviewView.swift",
       "kind": "BooleanLiteral",
-      "offset": 9667,
+      "offset": 10727,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/CameraPreviewView.swift",
       "kind": "BooleanLiteral",
-      "offset": 28311,
+      "offset": 29371,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/CameraPreviewView.swift",
       "kind": "BooleanLiteral",
-      "offset": 28486,
+      "offset": 29546,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/CameraPreviewView.swift",
       "kind": "BooleanLiteral",
-      "offset": 30505,
+      "offset": 31565,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/CameraPreviewView.swift",
       "kind": "BooleanLiteral",
-      "offset": 30654,
+      "offset": 31714,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/CameraPreviewView.swift",
       "kind": "IntegerLiteral",
-      "offset": 30779,
+      "offset": 31839,
       "length": 2,
       "value": "13"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/CameraPreviewView.swift",
       "kind": "IntegerLiteral",
-      "offset": 30934,
+      "offset": 31994,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/CameraPreviewView.swift",
       "kind": "BooleanLiteral",
-      "offset": 31242,
+      "offset": 32302,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/CameraPreviewView.swift",
       "kind": "IntegerLiteral",
-      "offset": 31406,
+      "offset": 32466,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/CameraPreviewView.swift",
       "kind": "StringLiteral",
-      "offset": 31580,
+      "offset": 32640,
       "length": 15,
       "value": "\"-cameraTiming\""
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/CameraPreviewView.swift",
       "kind": "IntegerLiteral",
-      "offset": 31640,
+      "offset": 32700,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/CameraPreviewView.swift",
       "kind": "BooleanLiteral",
-      "offset": 31677,
+      "offset": 32737,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/CameraPreviewView.swift",
       "kind": "StringLiteral",
-      "offset": 32663,
+      "offset": 33723,
       "length": 12,
       "value": "\"cam.timing\""
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/CameraPreviewView.swift",
       "kind": "BooleanLiteral",
-      "offset": 51448,
+      "offset": 52508,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/CameraPreviewView.swift",
       "kind": "IntegerLiteral",
-      "offset": 58768,
+      "offset": 59828,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/CameraPreviewView.swift",
       "kind": "IntegerLiteral",
-      "offset": 58783,
+      "offset": 59843,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/CameraPreviewView.swift",
       "kind": "BooleanLiteral",
-      "offset": 59006,
+      "offset": 60066,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/CameraPreviewView.swift",
       "kind": "BooleanLiteral",
-      "offset": 59038,
+      "offset": 60098,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/CameraPreviewView.swift",
       "kind": "FloatLiteral",
-      "offset": 59163,
+      "offset": 60223,
       "length": 4,
       "value": "0.01"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/CameraPreviewView.swift",
       "kind": "IntegerLiteral",
-      "offset": 59356,
+      "offset": 60416,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/CameraPreviewView.swift",
       "kind": "IntegerLiteral",
-      "offset": 59394,
+      "offset": 60454,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/CameraPreviewView.swift",
       "kind": "IntegerLiteral",
-      "offset": 60530,
+      "offset": 61590,
       "length": 4,
       "value": "1080"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/CameraPreviewView.swift",
       "kind": "IntegerLiteral",
-      "offset": 60576,
+      "offset": 61636,
       "length": 2,
       "value": "30"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/CameraPreviewView.swift",
       "kind": "BooleanLiteral",
-      "offset": 60602,
+      "offset": 61662,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/CameraPreviewView.swift",
       "kind": "BooleanLiteral",
-      "offset": 60628,
+      "offset": 61688,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/CameraPreviewView.swift",
       "kind": "IntegerLiteral",
-      "offset": 66858,
+      "offset": 67918,
       "length": 2,
       "value": "30"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/CameraPreviewView.swift",
       "kind": "BooleanLiteral",
-      "offset": 68068,
+      "offset": 69128,
       "length": 4,
       "value": "true"
     },

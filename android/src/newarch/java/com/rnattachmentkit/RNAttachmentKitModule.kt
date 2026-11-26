@@ -512,6 +512,10 @@ class RNAttachmentKitModule(reactContext: ReactApplicationContext) :
                             options.getDouble("attachMenuSinkIntoNav").toFloat() else com.rnattachmentkit.AttachMenuBarView.SINK_INTO_NAV_DP.toFloat(),
                         attachMenuMinBottomMargin = if (options.hasKey("attachMenuMinBottomMargin") && !options.isNull("attachMenuMinBottomMargin"))
                             options.getDouble("attachMenuMinBottomMargin").toFloat() else com.rnattachmentkit.AttachMenuBarView.BOTTOM_MARGIN_DP.toFloat(),
+                        // 첨부 메뉴 선택 탭 표시: "tint"(기본) | "filled" (테마색 캡슐 + 흰 글자)
+                        attachMenuSelectedStyle = if (options.hasKey("attachMenuSelectedStyle") && !options.isNull("attachMenuSelectedStyle"))
+                            options.getString("attachMenuSelectedStyle") ?: com.rnattachmentkit.AttachMenuBarView.STYLE_TINT
+                            else com.rnattachmentkit.AttachMenuBarView.STYLE_TINT,
                         // 위치 보내기 때 지도 이미지 캡처 여부. 기본 true (기존 그대로). false 면 이미지 없이 위치 정보만
                         captureLocationImage = !(options.hasKey("captureLocationImage") && !options.isNull("captureLocationImage")) ||
                             options.getBoolean("captureLocationImage"),

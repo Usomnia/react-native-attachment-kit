@@ -1,5 +1,5 @@
 import { NativeModules, Platform, TurboModuleRegistry, NativeEventEmitter, DeviceEventEmitter } from "react-native"
-import type { ImageResult, GalleryOptions, EditorOptions, SelectionChangeEvent, ViewerOptions, MediaGalleryOptions, MediaGalleryAppendPayload, MediaGalleryRemovePayload, Appearance, AIConfig, AIUsageEvent, AIChargeRequiredEvent } from "./types"
+import type { ImageResult, GalleryOptions, EditorOptions, SelectionChangeEvent, ViewerOptions, MediaGalleryOptions, MediaGalleryAppendPayload, MediaGalleryRemovePayload, Appearance, AttachMenuSelectedStyle, AIConfig, AIUsageEvent, AIChargeRequiredEvent } from "./types"
 
 const LINKING_ERROR = `The package 'react-native-attachment-kit' doesn't seem to be linked. Make sure: \n\n` + Platform.select({ ios: "- You have run 'pod install'\n", default: "" }) + "- You rebuilt the app after installing the package\n" + "- You are not using Expo Go\n"
 
@@ -18,6 +18,13 @@ let _defaultLanguageCode = "en";
 /** setDefaults/init 에 넘긴 언어 코드 그대로 (예: "zh-Hans", "pt-BR") — 주소(역지오코딩)는 UI 언어 목록으로 줄이지 않음 */
 let _rawLanguageCode: string | null = null;
 let _defaultAppearance: Appearance = "system";
+/** 첨부 메뉴 선택 탭 표시 기본값 — openGallery 에 attachMenuSelectedStyle 이 없을 때 씀 */
+let _defaultAttachMenuSelectedStyle: AttachMenuSelectedStyle = "tint";
+
+/** "filled" 외의 값(생략·오타 포함)은 "tint" */
+function normalizeAttachMenuSelectedStyle(value?: string | null): AttachMenuSelectedStyle {
+  return String(value ?? "").trim().toLowerCase() === "filled" ? "filled" : "tint"
+}
 
 /** "light" | "dark" 외의 값(생략·오타 포함)은 "system" */
 export function normalizeAppearance(value?: string | null): Appearance {
@@ -48,6 +55,11 @@ export interface InitOptions {
    * 각 open* 호출의 appearance 옵션이 있으면 그게 우선합니다.
    */
   appearance?: Appearance;
+  /**
+   * 첨부 메뉴 선택 탭 표시 기본값. "tint"(기본) = 테마색 글자, "filled" = 테마색 캡슐 + 흰 글자.
+   * openGallery 의 attachMenuSelectedStyle 이 있으면 그게 우선합니다.
+   */
+  attachMenuSelectedStyle?: AttachMenuSelectedStyle;
 }
 
 /** 기본값만 바꿀 때 (예: 앱 설정에서 테마/언어를 바꾼 직후). 넘긴 값만 바뀝니다. */
@@ -105,7 +117,7 @@ let _editorOpen = false
  */
 let _asyncImgProcessedSub: { remove: () => void } | null = null
 
-export type { AIConfig, AIUsageEvent, AIChargeRequiredEvent } from "./types"
+export type { AIConfig, AIUsageEvent, AIChargeRequiredEvent, AttachMenuSelectedStyle } from "./types"
 export type { ViewerActionKind, ViewerActionsState, ViewerActions, ViewerActionEvent, ViewerCommentInput, ViewerCommentResult, ViewerCommentTheme } from "./types"
 export type { VideoOptions, VideoProgressEvent, ViewerVideo, ViewerWillCloseEvent, ProcessingStartEvent, ProcessingStartItem, ThumbnailOptions, VideoPreviewOptions, SourceRect, SourceClipInsets, ViewerSourceUpdate } from "./types"
 export type { SelectionChangeEvent, Appearance, AttachLocationResult, MapViewerOptions, ReverseGeocodeOptions, ReverseGeocodeResult, ReverseGeocodeErrorCode, AttachFileResult, AttachFileFailure, LocationThumbnailOptions, LocationThumbnailResult } from "./types"
@@ -189,6 +201,9 @@ const AttachmentKit: RNAttachmentKit = {
     if (options?.appearance) {
       _defaultAppearance = normalizeAppearance(options.appearance);
     }
+    if (options?.attachMenuSelectedStyle) {
+      _defaultAttachMenuSelectedStyle = normalizeAttachMenuSelectedStyle(options.attachMenuSelectedStyle);
+    }
     if (!RNAttachmentKitModule) {
       throw new Error(LINKING_ERROR)
     }
@@ -202,6 +217,7 @@ const AttachmentKit: RNAttachmentKit = {
       _rawLanguageCode = options.languageCode
     }
     if (options?.appearance) _defaultAppearance = normalizeAppearance(options.appearance)
+    if (options?.attachMenuSelectedStyle) _defaultAttachMenuSelectedStyle = normalizeAttachMenuSelectedStyle(options.attachMenuSelectedStyle)
   },
 
   getDefaults: () => ({ languageCode: _defaultLanguageCode, themeColor: _defaultThemeColor, appearance: _defaultAppearance }),
@@ -287,8 +303,10 @@ const AttachmentKit: RNAttachmentKit = {
         themeColor: _defaultThemeColor,
         languageCode: _defaultLanguageCode,
         appearance: _defaultAppearance,
+        attachMenuSelectedStyle: _defaultAttachMenuSelectedStyle,
         ...restOptions,
       }
+      nativeOptions.attachMenuSelectedStyle = normalizeAttachMenuSelectedStyle(nativeOptions.attachMenuSelectedStyle)
       if (video) {
         // onProgress 콜백은 네이티브로 넘기지 않음
         const { onProgress, ...videoRest } = video

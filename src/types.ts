@@ -1,5 +1,11 @@
 /** 화면 모드: 기기 설정 따름 / 라이트 강제 / 다크 강제 */
 export type Appearance = "system" | "light" | "dark"
+/**
+ * 첨부 메뉴 바의 선택된 탭 표시.
+ * - "tint"(기본): 글자·아이콘만 테마색 (기존과 같음). 진한 테마색은 다크 모드·사진 위 유리에서 잘 안 보일 수 있음
+ * - "filled": 선택 캡슐을 테마색으로 채우고 글자·아이콘은 흰색 (사진·유리 바탕에 상관없이 잘 읽힘. 흰 글자 대비가 모자라면 채움색을 어둡게)
+ */
+export type AttachMenuSelectedStyle = "tint" | "filled"
 
 /** 모듈이 번역을 내장한 언어 코드 (ISO 639-1, 59개) */
 export type SupportedLanguageCode = "af" | "ar" | "be" | "bg" | "bn" | "ca" | "cs" | "cy" | "da" | "de" | "el" | "en" | "eo" | "es" | "et" | "fa" | "fi" | "fr" | "ga" | "gl" | "gu" | "he" | "hi" | "hr" | "ht" | "hu" | "id" | "is" | "it" | "ja" | "ka" | "kn" | "ko" | "lt" | "lv" | "mk" | "mr" | "ms" | "mt" | "nl" | "no" | "pl" | "pt" | "ro" | "ru" | "sk" | "sl" | "sq" | "sv" | "sw" | "ta" | "te" | "th" | "tl" | "tr" | "uk" | "ur" | "vi" | "zh"
@@ -264,6 +270,8 @@ export interface GalleryOptions {
    */
   attachMenuSinkIntoNav?: number
   attachMenuMinBottomMargin?: number
+  /** 첨부 메뉴 선택 탭 표시 (기본: init/setDefaults 값, 없으면 "tint"). AttachMenuSelectedStyle 참고 */
+  attachMenuSelectedStyle?: AttachMenuSelectedStyle
   /**
    * 위치 탭에서 위치를 보냈을 때 호출됩니다. 이때 openGallery 는 빈 배열로 끝납니다.
    */

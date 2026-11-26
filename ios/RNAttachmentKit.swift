@@ -1116,6 +1116,8 @@ class RNAttachmentKit: RCTEventEmitter {
 
             // 첨부 메뉴(갤러리 / 위치 / 파일). 기본 false — 켜지 않으면 기존과 같음
             galleryVC.showsAttachMenu = options["showAttachMenu"] as? Bool ?? false
+            // 첨부 메뉴 선택 탭 표시: "tint"(기본) = 테마색 글자 / "filled" = 테마색 캡슐 + 흰 글자
+            galleryVC.attachMenuSelectedStyle = AttachMenuBar.SelectedStyle(rawValue: (options["attachMenuSelectedStyle"] as? String ?? "").lowercased()) ?? .tint
             // 위치 보내기 때 지도 캡처 이미지 (기본 true). false 면 위치 정보만 — 받는 쪽이 renderLocationThumbnail 로 그림
             galleryVC.capturesLocationImage = options["captureLocationImage"] as? Bool ?? true
             // 동영상: mediaType "photo"(기본) | "video" | "all" + video 옵션 (지시서 3-1)

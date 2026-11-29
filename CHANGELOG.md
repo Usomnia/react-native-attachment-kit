@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.11 — 2026-11-29
+
+- Added a native image viewer share callback on iOS and Android so host apps can present their own sharing destinations.
+
 ## 1.2.10 — 2026-11-27
 
 - **Gallery sheet (Android): `appearance: 'dark'` / `'light'` now also holds for the gallery itself, not only the editor** — 2026-11-27. HeyTalk's voice room opens the native picker with appearance 'dark' (its screen is always dark); on a phone in light mode the editor came up dark but the gallery sheet (grid background, titles, tab labels) was light. `getContext()` already returned a context with the night bit overridden, but `BottomSheetDialog` (an `AppCompatDialog`) applies its own day/night when it is created — from the app default (follow system) — and rewrote that context's resource configuration back to light before `onCreateView` inflated the sheet. `ImagePickerBottomSheet.onGetLayoutInflater` now sets the dialog delegate's `localNightMode` to `TurboImagePickerConfig.delegateNightMode` right after the dialog is created and before the view is inflated, only when appearance is not 'system'. 'system' is unchanged. Checked on an emulator in light mode with HeyTalk's native chat room forced to open the picker dark: before — grid background white, title and tab labels dark text; after — whole sheet dark (log: onCreateView night=UI_MODE_NIGHT_YES). iOS not affected.

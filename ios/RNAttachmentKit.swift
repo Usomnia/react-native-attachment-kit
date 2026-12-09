@@ -663,6 +663,10 @@ class RNAttachmentKit: RCTEventEmitter {
             viewerVC.deleteConfirmGroupMessage = deleteConfirmGroupMessage
             if let deleteButtonText = deleteButtonText { viewerVC.deleteButtonText = deleteButtonText }
             viewerVC.deleteOptions = deleteOptions
+            // 1.3.0: 앱이 등록한 확장(사이 페이지·하단 보조 영역). 이름이 없거나 등록 안 됐으면 아무 일 없음
+            if let ext = options["viewerExtension"] as? [String: Any], let key = ext["key"] as? String {
+                ViewerExtensionRegistry.configure(key, viewer: viewerVC, params: ext["params"] as? [String: Any] ?? [:])
+            }
             
             self.zoomAnimator.animationType = animationType
             self.zoomAnimator.closeAnimationType = closeAnimationType
@@ -909,7 +913,8 @@ class RNAttachmentKit: RCTEventEmitter {
                             
                             editorVC.onConfirm = { [weak self, weak editorVC] (editedAsset, editedImage, filterState, caption) in
                                 editorVC?.dismiss(animated: true) {
-                                    self?.processEditorResult(asset: editedAsset, croppedImage: editedImage, filterState: filterState, caption: caption, galleryVC: nil, targetMaxWidth: parsedMaxWidth, targetMaxHeight: parsedMaxHeight, thumbnail: parsedThumbnail, resolve: { resultArr in
+                                    // 1.3.1: 파일·주소 사진(PHAsset 없음)을 고치지 않고 [전송] 하면 editedImage 가 nil — 원본 이미지로 (예전: asset! 에서 앱 충돌, HeyTalk 가입 QA R3)
+                                    self?.processEditorResult(asset: editedAsset, croppedImage: editedImage ?? image, filterState: filterState, caption: caption, galleryVC: nil, targetMaxWidth: parsedMaxWidth, targetMaxHeight: parsedMaxHeight, thumbnail: parsedThumbnail, resolve: { resultArr in
                                         var resultDict = (resultArr as? [[String: Any]])?.first ?? (resultArr as? [String: Any]) ?? [:]
                                         // For remote URLs, we preserve originalUri if editedFileUri isn't provided
                                         let originalRemoteUrl = (options["editedFileUri"] as? String) ?? uri
@@ -1483,14 +1488,16 @@ class RNAttachmentKit: RCTEventEmitter {
             
             if let cropped = croppedImage {
                 handleBaseImage(cropped)
-            } else {
-                _ = photoManager.requestFullImage(for: asset!, targetSize: targetSize, progressHandler: nil) { fullImage in
+            } else if let asset = asset {
+                _ = photoManager.requestFullImage(for: asset, targetSize: targetSize, progressHandler: nil) { fullImage in
                     if let fullImage = fullImage {
                         handleBaseImage(fullImage)
                     } else {
                         dispatchGroup.leave()
                     }
                 }
+            } else {
+                dispatchGroup.leave() // 1.3.1: 이미지도 사진첩 항목도 없음 — 아래에서 결과 없음으로 거절 (강제 언래핑 충돌 대신)
             }
             
             dispatchGroup.wait()

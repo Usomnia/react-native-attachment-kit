@@ -478,6 +478,27 @@ public enum LicenseGate {
   @_Concurrency::MainActor @preconcurrency public var deleteOptions: [RNAttachmentKit::RemoteImageViewerViewController.RNAttachmentKit::DeleteOption]
   @_Concurrency::MainActor @preconcurrency public var onImageDeleted: ((Swift::Int, Swift::String, Swift::String?) -> Swift::Void)?
   @_Concurrency::MainActor @preconcurrency public var onWillDismissForDelete: (() -> Swift::Void)?
+  public struct InsertedPage {
+    public let id: Swift::String
+    public let afterIndex: Swift::Int
+    public let counterText: Swift::String?
+    public let hidesMediaActions: Swift::Bool
+    public let thumbnailText: Swift::String?
+    public init(id: Swift::String, afterIndex: Swift::Int, counterText: Swift::String? = nil, hidesMediaActions: Swift::Bool = true, thumbnailText: Swift::String? = nil)
+  }
+  @_Concurrency::MainActor @preconcurrency public var insertedPages: [RNAttachmentKit::RemoteImageViewerViewController.RNAttachmentKit::InsertedPage] {
+    get
+    set
+  }
+  @_Concurrency::MainActor @preconcurrency public var insertedPageViewProvider: ((RNAttachmentKit::RemoteImageViewerViewController.RNAttachmentKit::InsertedPage) -> UIKit::UIView?)?
+  @_Concurrency::MainActor @preconcurrency public var onInsertedPageShown: ((RNAttachmentKit::RemoteImageViewerViewController.RNAttachmentKit::InsertedPage) -> Swift::Void)?
+  @_Concurrency::MainActor @preconcurrency public var onInsertedPageHidden: ((RNAttachmentKit::RemoteImageViewerViewController.RNAttachmentKit::InsertedPage) -> Swift::Void)?
+  @_Concurrency::MainActor @preconcurrency public var currentInsertedPage: RNAttachmentKit::RemoteImageViewerViewController.RNAttachmentKit::InsertedPage? {
+    get
+  }
+  @_Concurrency::MainActor @preconcurrency public var isOnInsertedPage: Swift::Bool {
+    get
+  }
   @_Concurrency::MainActor @preconcurrency public func appendImages(urls: [Swift::String], placeholders: [Swift::String]?, cacheFiles newCacheFiles: [Swift::String]?, videos newVideos: [RNAttachmentKit::ViewerVideoItem?]? = nil)
   @_Concurrency::MainActor @preconcurrency public static func isImageCached(for urlString: Swift::String) -> Swift::Bool
   @_Concurrency::MainActor @preconcurrency public static func prefetchImage(from urlString: Swift::String, completion: @escaping (UIKit::UIImage?) -> Swift::Void)
@@ -499,7 +520,9 @@ public enum LicenseGate {
     @objc get
   }
   @_Concurrency::MainActor @preconcurrency @objc override dynamic public func viewDidDisappear(_ animated: Swift::Bool)
+  @_Concurrency::MainActor @preconcurrency public func addDidCloseHandler(_ handler: @escaping () -> Swift::Void)
   @_Concurrency::MainActor @preconcurrency @objc override dynamic public func viewDidLayoutSubviews()
+  @_Concurrency::MainActor @preconcurrency @objc override dynamic public func viewWillTransition(to size: CoreFoundation::CGSize, with coordinator: any UIKit::UIViewControllerTransitionCoordinator)
   @_Concurrency::MainActor @preconcurrency public func closeFromOutside()
   @_Concurrency::MainActor @preconcurrency public func updateSocialActions(liked: Swift::Bool?, likeCount: Swift::Int?, commentCount: Swift::Int?, bookmarked: Swift::Bool?)
   @_Concurrency::MainActor @preconcurrency public func presentCommentComposer()
@@ -513,6 +536,7 @@ extension RNAttachmentKit::RemoteImageViewerViewController : UIKit::UIGestureRec
 extension RNAttachmentKit::RemoteImageViewerViewController : UIKit::UIScrollViewDelegate {
   @_Concurrency::MainActor @preconcurrency @objc dynamic public func scrollViewDidScroll(_ scrollView: UIKit::UIScrollView)
   @_Concurrency::MainActor @preconcurrency @objc dynamic public func scrollViewDidEndDragging(_ scrollView: UIKit::UIScrollView, willDecelerate decelerate: Swift::Bool)
+  @_Concurrency::MainActor @preconcurrency @objc dynamic public func scrollViewDidEndScrollingAnimation(_ scrollView: UIKit::UIScrollView)
   @_Concurrency::MainActor @preconcurrency @objc dynamic public func scrollViewDidEndDecelerating(_ scrollView: UIKit::UIScrollView)
 }
 extension RNAttachmentKit::RemoteImageViewerViewController : UIKit::UICollectionViewDataSource, UIKit::UICollectionViewDelegate {
@@ -523,6 +547,18 @@ extension RNAttachmentKit::RemoteImageViewerViewController : UIKit::UICollection
 extension RNAttachmentKit::RemoteImageViewerViewController {
   @_Concurrency::MainActor @preconcurrency public func willCloseEventBody() -> [Swift::String : Any]
   @_Concurrency::MainActor @preconcurrency public func videoCloseSnapshot(in container: UIKit::UIView) -> (image: UIKit::UIImage, frame: CoreFoundation::CGRect)?
+}
+public enum ViewerExtensionRegistry {
+  public typealias Configurator = (_ viewer: RNAttachmentKit::RemoteImageViewerViewController, _ params: [Swift::String : Any]) -> Swift::Void
+  public static func register(_ key: Swift::String, _ configure: @escaping RNAttachmentKit::ViewerExtensionRegistry.RNAttachmentKit::Configurator)
+  public static func unregister(_ key: Swift::String)
+  @discardableResult
+  public static func configure(_ key: Swift::String, viewer: RNAttachmentKit::RemoteImageViewerViewController, params: [Swift::String : Any]) -> Swift::Bool
+}
+extension RNAttachmentKit::RemoteImageViewerViewController {
+  @_Concurrency::MainActor @preconcurrency public func reloadInsertedPages()
+  @_Concurrency::MainActor @preconcurrency public func setBottomAccessory(_ accessory: UIKit::UIView?, height: CoreFoundation::CGFloat)
+  @_Concurrency::MainActor @preconcurrency public func setBottomAccessoryHeight(_ height: CoreFoundation::CGFloat, animated: Swift::Bool = true)
 }
 public struct Localizer {
   public static let supportedLanguageCodes: [Swift::String]

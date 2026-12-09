@@ -756,6 +756,20 @@ export interface ViewerOptions {
    * Default: false.
    */
   useOverlayViewer?: boolean
+  /**
+   * 1.3.0 — app extension for this viewer: inserted pages between photos and/or a view under the photos.
+   * The module only calls the native code the host app registered under `key`
+   * (iOS `ViewerExtensionRegistry.register`, Android `ViewerExtensionRegistry.register`) with `params`;
+   * what those views are is up to the app. Omitted (or a key nobody registered) = the viewer behaves exactly as before.
+   * Android: overlay viewer (`useOverlayViewer`) only.
+   */
+  viewerExtension?: ViewerExtension
+}
+
+/** See `ViewerOptions.viewerExtension` (1.3.0) */
+export interface ViewerExtension {
+  key: string
+  params?: Record<string, unknown>
 }
 
 export interface SelectionChangeEvent {

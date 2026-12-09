@@ -741,6 +741,14 @@ class RNAttachmentKitModule(reactContext: ReactApplicationContext) :
                     if (options.hasKey("closeAnimationType")) {
                         putString("closeAnimationType", options.getString("closeAnimationType"))
                     }
+                    // 열기·닫기 시간(ms) — 앱이 줬을 때만 넘깁니다. 이 오버레이 뷰어 분기는 그동안
+                    // openDuration/closeDuration 을 넘기지 않아 RN 값이 무시됐습니다 (1.2.9).
+                    if (options.hasKey("openDuration") && !options.isNull("openDuration")) {
+                        putInt("openDuration", options.getDouble("openDuration").toInt().coerceIn(0, 2000))
+                    }
+                    if (options.hasKey("closeDuration") && !options.isNull("closeDuration")) {
+                        putInt("closeDuration", options.getDouble("closeDuration").toInt().coerceIn(0, 2000))
+                    }
                     if (startX != -1f) {
                         putFloat("startX", startX)
                         putFloat("startY", startY)
@@ -892,8 +900,18 @@ class RNAttachmentKitModule(reactContext: ReactApplicationContext) :
                 }
                 // 이전 세션에서 남은 sticky 좌표가 이번 오픈에 잘못 적용되지 않도록 초기화.
                 ImageViewerOverlayView.clearPendingCoordinates()
+                // 1.3.0: 앱이 등록한 확장(사이 페이지·하단 보조 영역). 이름이 없거나 등록 안 됐으면 예전과 같음
+                val ext = if (options.hasKey("viewerExtension") && !options.isNull("viewerExtension")) options.getMap("viewerExtension")?.toHashMap() else null
+                val extKey = ext?.get("key") as? String
                 activity.runOnUiThread {
-                    ImageViewerOverlayView.present(activity, args)
+                    if (extKey == null) {
+                        ImageViewerOverlayView.present(activity, args)
+                    } else {
+                        val overlay = ImageViewerOverlayView(activity, args)
+                        @Suppress("UNCHECKED_CAST")
+                        ViewerExtensionRegistry.configure(extKey, overlay, (ext["params"] as? Map<String, Any?>) ?: emptyMap())
+                        overlay.show()
+                    }
                 }
                 promise.resolve(null)
                 return

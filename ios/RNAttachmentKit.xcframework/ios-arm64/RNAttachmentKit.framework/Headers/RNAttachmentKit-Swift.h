@@ -603,6 +603,7 @@ SWIFT_CLASS("_TtC15RNAttachmentKit31RemoteImageViewerViewController")
 @property (nonatomic, readonly) BOOL prefersHomeIndicatorAutoHidden;
 - (void)viewDidDisappear:(BOOL)animated;
 - (void)viewDidLayoutSubviews;
+- (void)viewWillTransitionToSize:(CGSize)size withTransitionCoordinator:(id <UIViewControllerTransitionCoordinator> _Nonnull)coordinator;
 - (nonnull instancetype)initWithNibName:(NSString * _Nullable)nibNameOrNil bundle:(NSBundle * _Nullable)nibBundleOrNil SWIFT_UNAVAILABLE;
 @end
 
@@ -620,6 +621,8 @@ SWIFT_CLASS("_TtC15RNAttachmentKit31RemoteImageViewerViewController")
 @interface RemoteImageViewerViewController (SWIFT_EXTENSION(RNAttachmentKit)) <UIScrollViewDelegate>
 - (void)scrollViewDidScroll:(UIScrollView * _Nonnull)scrollView;
 - (void)scrollViewDidEndDragging:(UIScrollView * _Nonnull)scrollView willDecelerate:(BOOL)decelerate;
+/// 썸네일 칸을 눌러 넘긴 뒤 (애니메이션 스크롤이 멈춤) → 사이 페이지 자리 다시 확인
+- (void)scrollViewDidEndScrollingAnimation:(UIScrollView * _Nonnull)scrollView;
 - (void)scrollViewDidEndDecelerating:(UIScrollView * _Nonnull)scrollView;
 @end
 

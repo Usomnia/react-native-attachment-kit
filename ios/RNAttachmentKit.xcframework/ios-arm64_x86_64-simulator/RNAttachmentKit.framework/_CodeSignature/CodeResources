@@ -6,7 +6,7 @@
 	<dict>
 		<key>Assets.car</key>
 		<data>
-		5lIiXStsCPa33fhgl7Xgdq1+Irs=
+		TGMo9PPkYtqbbk5XD3KpXWKQReA=
 		</data>
 		<key>Base.lproj/LaunchScreen.storyboardc/01J-lp-oVM-view-Ze5-6b-2t3.nib</key>
 		<data>
@@ -30,7 +30,7 @@
 		</data>
 		<key>Modules/RNAttachmentKit.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		baWaRdjyhwZk1r8EMtylmCs8BJs=
+		3xBq5mhacAtEoisjTVzIt4sIsec=
 		</data>
 		<key>Modules/RNAttachmentKit.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -46,11 +46,11 @@
 		</data>
 		<key>Modules/RNAttachmentKit.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		w1j0ycpRPVrBdsXMubzlA5WN8d4=
+		5aiAQP6sonqkCwk8mmm9POjRykI=
 		</data>
 		<key>Modules/RNAttachmentKit.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		baWaRdjyhwZk1r8EMtylmCs8BJs=
+		3xBq5mhacAtEoisjTVzIt4sIsec=
 		</data>
 		<key>Modules/RNAttachmentKit.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -66,7 +66,7 @@
 		</data>
 		<key>Modules/RNAttachmentKit.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		ht3GvzrPgv5I/N5Z/fbfJ9PEKiU=
+		wARNLYupGlBpz/Nf8QB6NU6iEGQ=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -227,7 +227,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			c1hPRTt7oWXXQONiI89jm7pf6OaSEK1hYoZ64MRKTPc=
+			FYHHfW350tArrTyv+Ihz6WpynqxYo2klK35u61lSs3U=
 			</data>
 		</dict>
 		<key>Base.lproj/LaunchScreen.storyboardc/01J-lp-oVM-view-Ze5-6b-2t3.nib</key>
@@ -262,7 +262,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			2I9/eZ/rP22XB5fLvOdDwvSvDaVoqDSOVIwqZDvQbpc=
+			tYtZSM04OjmfD+sU+rFsZMgz58cMG4WDef/YynUaI84=
 			</data>
 		</dict>
 		<key>Modules/RNAttachmentKit.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -290,14 +290,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			n9TdZLG8Of6i22eVAZAvCc+nFVxYfKR86O/UHA2D3YQ=
+			Wlvvp8JATq+awzCWPq6XvMxWUolefuBvSEFKapxVYJ4=
 			</data>
 		</dict>
 		<key>Modules/RNAttachmentKit.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			2I9/eZ/rP22XB5fLvOdDwvSvDaVoqDSOVIwqZDvQbpc=
+			tYtZSM04OjmfD+sU+rFsZMgz58cMG4WDef/YynUaI84=
 			</data>
 		</dict>
 		<key>Modules/RNAttachmentKit.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -325,7 +325,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			CXzaEjp8KyO8iU62tuvW8Sx7LKjoctB+D1VGasblaIE=
+			Bqa6uWUYAiB+gShv42JCSrUkvlAqeD6tiN+mxdkLSsk=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

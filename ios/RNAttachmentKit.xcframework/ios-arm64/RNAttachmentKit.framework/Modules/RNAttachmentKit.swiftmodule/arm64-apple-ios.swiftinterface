@@ -436,6 +436,8 @@ public enum LicenseGate {
   @_Concurrency::MainActor @preconcurrency public static var shareSelection: (([Swift::String : Any]) -> Swift::Void)?
   @objc deinit
   @_Concurrency::MainActor @preconcurrency public var onPageChanged: ((Swift::Int) -> Swift::Void)?
+  @_Concurrency::MainActor @preconcurrency public var openingVideoFrame: UIKit::UIImage?
+  @_Concurrency::MainActor @preconcurrency public var loopVideos: Swift::Bool
   @_Concurrency::MainActor @preconcurrency public var videos: [RNAttachmentKit::ViewerVideoItem?]
   @_Concurrency::MainActor @preconcurrency public var prefersPlaceholderThumbnails: Swift::Bool
   @_Concurrency::MainActor @preconcurrency public var hasMoreItems: Swift::Bool {
@@ -761,6 +763,7 @@ extension RNAttachmentKit::MediaGalleryViewController : UIKit::UICollectionViewD
 @objc @_inheritsConvenienceInitializers @_Concurrency::MainActor @preconcurrency public class ZoomTransitionAnimator : ObjectiveC::NSObject, UIKit::UIViewControllerAnimatedTransitioning {
   @_Concurrency::MainActor @preconcurrency public var isPresenting: Swift::Bool
   @_Concurrency::MainActor @preconcurrency public var sourceRect: CoreFoundation::CGRect
+  @_Concurrency::MainActor @preconcurrency public var onVideoCloseFrame: ((UIKit::UIImage) -> Swift::Void)?
   @_Concurrency::MainActor @preconcurrency public var sourceImage: UIKit::UIImage?
   @_Concurrency::MainActor @preconcurrency public var imageAspectRatio: CoreFoundation::CGFloat?
   @_Concurrency::MainActor @preconcurrency public var animationType: Swift::String

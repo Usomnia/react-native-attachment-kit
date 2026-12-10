@@ -823,6 +823,7 @@ class RNAttachmentKitModule(reactContext: ReactApplicationContext) :
                     putBoolean("showActionButtons", !options.hasKey("showActionButtons") || options.getBoolean("showActionButtons"))
                     putBoolean("showDeleteButton", !options.hasKey("showDeleteButton") || options.getBoolean("showDeleteButton"))
                     // 처음에 상단바·하단바·동영상 조작 UI 를 숨긴 채로 엶 (탭하면 보임)
+                    putBoolean("loopVideos", options.hasKey("loopVideos") && options.getBoolean("loopVideos"))
                     putBoolean("startWithUiHidden", options.hasKey("startWithUiHidden") && options.getBoolean("startWithUiHidden"))
                     // 상단바 소셜 아이콘(좋아요·댓글·책갈피) — RN ViewerOptions.actions (이 오버레이 뷰어만)
                     if (options.hasKey("actions") && !options.isNull("actions")) {

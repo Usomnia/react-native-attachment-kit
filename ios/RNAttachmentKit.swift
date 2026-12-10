@@ -649,6 +649,7 @@ class RNAttachmentKit: RCTEventEmitter {
             }
             viewerVC.showActionButtons = showActionButtons
             viewerVC.showDeleteButton = showDeleteButton
+            viewerVC.loopVideos = options["loopVideos"] as? Bool ?? false
             viewerVC.startWithUiHidden = startWithUiHidden
             viewerVC.socialActions = socialActions
             // 댓글 아이콘 → 뷰어 안 네이티브 입력창 (actions.commentInput)

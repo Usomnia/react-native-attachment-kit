@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.5.5 — 2026-12-10
+
+- The iOS viewer and Android overlay support optional `loopVideos` playback and resume each video when revisiting its page.
+- Native hosts can supply the playing frame for the opening transition and receive the closing frame to resume inline playback. Times use the existing `startTime` and per-page position APIs.
+
 ## 1.4.1 — 2026-12-10
 
 - **Video editor (iOS + Android): the player follows the trim drag live** — 2026-12-10. Asked by the owner after 1.4.0: while moving the range or dragging a handle, the large preview changed only once, after the finger was lifted. Now it keeps updating during the drag — the range start for the front handle and for moving the range, the range end for the back handle — and on release the range plays from its start as before. No API or option changes.

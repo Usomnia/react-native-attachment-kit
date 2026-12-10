@@ -691,6 +691,8 @@ export interface ViewerOptions {
    * 숨긴 동안에도 동영상이 멈추면 ▶, 받는 중·로딩 중이면 로딩 표시는 보임. (Android 는 useOverlayViewer 뷰어에서만)
    */
   startWithUiHidden?: boolean
+  /** Repeat videos and resume their position when revisiting a page. */
+  loopVideos?: boolean
   /** 여러 장(묶음사진)일 때 저장 액션시트에 쓰는 문구들 - 기본값은 한국어. */
   saveAllText?: string
   saveOneText?: string

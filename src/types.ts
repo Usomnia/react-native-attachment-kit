@@ -144,6 +144,11 @@ export interface VideoOptions {
   allowTrim?: boolean
   /** 음소거 버튼 표시. 기본 true (P2 부터) */
   allowMute?: boolean
+  /**
+   * 편집 화면의 색 필터 [효과] 버튼 (원본 + 7개, 세기 슬라이더). 기본 true. false 면 버튼이 없고 필터 없이 보냄 (1.5.0, iOS + Android).
+   * 고른 필터는 미리보기에 바로 보이고, 보낼 때 구간·해상도와 함께 영상에 구워짐 (소리 그대로, 포스터·previewUri 에도 반영)
+   */
+  allowFilter?: boolean
   /** 코덱. 기본 "h264". "hevc" 는 용량이 작지만 수신 기기 호환을 확인한 경우만 */
   codec?: "h264" | "hevc"
   /**

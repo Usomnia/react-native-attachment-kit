@@ -931,6 +931,7 @@ public struct VideoExportOptions {
   public var codec: Swift::String
   public var posterFormat: Swift::String
   public var preview: RNAttachmentKit::VideoPreviewOptions?
+  public var allowFilter: Swift::Bool
   public init()
   public init(dictionary d: [Swift::String : Any]?)
 }
@@ -948,8 +949,13 @@ public struct VideoEditState : Swift::Equatable, Swift::Hashable {
   public var cropW: Swift::Double
   public var cropH: Swift::Double
   public var overlayImage: UIKit::UIImage?
+  public var filterId: Swift::String
+  public var filterIntensity: Swift::Double
   public init(qualityHeight: Swift::Int? = nil)
   public var hasOverlay: Swift::Bool {
+    get
+  }
+  public var hasFilter: Swift::Bool {
     get
   }
   public var cropRect: CoreFoundation::CGRect {
@@ -1027,6 +1033,18 @@ final public class VideoExporter {
   @_Concurrency::MainActor @preconcurrency @objc override final public func layoutSubviews()
   @_Concurrency::MainActor @preconcurrency @objc override final public func willMove(toSuperview newSuperview: UIKit::UIView?)
   @objc deinit
+}
+public struct VideoFilter {
+  public let id: Swift::String
+  public let matrix: [Swift::Float]
+}
+public enum VideoFilters {
+  public static let originalId: Swift::String
+  public static let all: [RNAttachmentKit::VideoFilter]
+  public static let ciContext: CoreImage::CIContext
+  public static func matrix(id: Swift::String, intensity: Swift::Double) -> [Swift::Float]?
+  public static func apply(matrix m: [Swift::Float], to image: CoreImage::CIImage) -> CoreImage::CIImage
+  public static func apply(id: Swift::String, intensity: Swift::Double, to image: UIKit::UIImage) -> UIKit::UIImage
 }
 public struct ViewerVideoItem {
   public var uri: Swift::String

@@ -71490,275 +71490,254 @@
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 24916,
+      "offset": 24917,
       "length": 4,
       "value": "0.01"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 24923,
+      "offset": 24924,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 25546,
+      "offset": 25547,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 25573,
+      "offset": 25574,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 26284,
+      "offset": 26285,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 26376,
+      "offset": 26377,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "Dictionary",
-      "offset": 26508,
+      "offset": 26509,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 33501,
+      "offset": 33502,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 33506,
+      "offset": 33507,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 33524,
+      "offset": 33525,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 33529,
+      "offset": 33530,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 33630,
+      "offset": 33631,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 33635,
+      "offset": 33636,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 33669,
+      "offset": 33670,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 33674,
+      "offset": 33675,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 42066,
+      "offset": 42099,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 43446,
+      "offset": 43479,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 43896,
+      "offset": 43929,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 43949,
+      "offset": 43982,
       "length": 3,
       "value": "120"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 43962,
+      "offset": 43995,
       "length": 3,
       "value": "120"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 44034,
+      "offset": 44067,
       "length": 3,
       "value": "0.5"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 44059,
+      "offset": 44092,
       "length": 3,
       "value": "600"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 44130,
+      "offset": 44163,
       "length": 3,
       "value": "0.5"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 44155,
+      "offset": 44188,
       "length": 3,
       "value": "600"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 44249,
+      "offset": 44282,
       "length": 2,
       "value": "12"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 44281,
+      "offset": 44314,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 44348,
+      "offset": 44381,
       "length": 3,
       "value": "0.5"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 44390,
+      "offset": 44423,
       "length": 3,
       "value": "600"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "Array",
-      "offset": 44599,
+      "offset": 44632,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 44931,
+      "offset": 44964,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 44981,
+      "offset": 45014,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "Array",
-      "offset": 45034,
+      "offset": 45067,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 46059,
+      "offset": 46092,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 46249,
+      "offset": 46282,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 46308,
+      "offset": 46341,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "StringLiteral",
-      "offset": 46573,
+      "offset": 46606,
       "length": 13,
       "value": "\"ic_text_add\""
-    },
-    {
-      "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 46721,
-      "length": 2,
-      "value": "10"
-    },
-    {
-      "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 46731,
-      "length": 2,
-      "value": "10"
-    },
-    {
-      "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 46743,
-      "length": 2,
-      "value": "10"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
@@ -71770,308 +71749,329 @@
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 46836,
+      "offset": 46764,
+      "length": 2,
+      "value": "10"
+    },
+    {
+      "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 46776,
+      "length": 2,
+      "value": "10"
+    },
+    {
+      "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 46787,
+      "length": 2,
+      "value": "10"
+    },
+    {
+      "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 46869,
       "length": 2,
       "value": "22"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "StringLiteral",
-      "offset": 46903,
+      "offset": 46936,
       "length": 6,
       "value": "\"plus\""
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 47111,
+      "offset": 47144,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 47382,
+      "offset": 47415,
       "length": 2,
       "value": "20"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "StringLiteral",
-      "offset": 47445,
+      "offset": 47478,
       "length": 7,
       "value": "\"trash\""
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 47591,
+      "offset": 47624,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 47860,
+      "offset": 47893,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 47919,
+      "offset": 47952,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 48095,
+      "offset": 48128,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 48182,
+      "offset": 48215,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "StringLiteral",
-      "offset": 48426,
+      "offset": 48459,
       "length": 6,
       "value": "\"text\""
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 48501,
+      "offset": 48534,
       "length": 2,
       "value": "16"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 48622,
+      "offset": 48655,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 48801,
+      "offset": 48834,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 48887,
+      "offset": 48920,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "Array",
-      "offset": 49179,
+      "offset": 49212,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 50752,
+      "offset": 50785,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 50985,
+      "offset": 51018,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "Dictionary",
-      "offset": 52584,
+      "offset": 52617,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "Array",
-      "offset": 52648,
+      "offset": 52681,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 55166,
+      "offset": 55199,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 55270,
+      "offset": 55303,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "StringLiteral",
-      "offset": 103046,
+      "offset": 103079,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 129061,
+      "offset": 129094,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "Array",
-      "offset": 129128,
+      "offset": 129161,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "Array",
-      "offset": 129193,
+      "offset": 129226,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "StringLiteral",
-      "offset": 141517,
+      "offset": 141550,
       "length": 16,
       "value": "\"EditorPageCell\""
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 141642,
+      "offset": 141675,
       "length": 3,
       "value": "1.0"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 141676,
+      "offset": 141709,
       "length": 3,
       "value": "5.0"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 141722,
+      "offset": 141755,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 141772,
+      "offset": 141805,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 141799,
+      "offset": 141832,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 141829,
+      "offset": 141862,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 142046,
+      "offset": 142079,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 142089,
+      "offset": 142122,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 142248,
+      "offset": 142281,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 142573,
+      "offset": 142606,
       "length": 2,
       "value": "-1"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 150361,
+      "offset": 150394,
       "length": 3,
       "value": "1.0"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 150407,
+      "offset": 150440,
       "length": 3,
       "value": "1.0"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 150422,
+      "offset": 150455,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 150528,
+      "offset": 150561,
       "length": 3,
       "value": "2.5"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 150694,
+      "offset": 150727,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 150710,
+      "offset": 150743,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/ImageEditorViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 150745,
+      "offset": 150778,
       "length": 4,
       "value": "true"
     },
@@ -82395,232 +82395,260 @@
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/EditorVideoPage.swift",
-      "kind": "IntegerLiteral",
-      "offset": 20043,
-      "length": 1,
-      "value": "1"
-    },
-    {
-      "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/EditorVideoPage.swift",
-      "kind": "IntegerLiteral",
-      "offset": 20082,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/EditorVideoPage.swift",
-      "kind": "IntegerLiteral",
-      "offset": 20119,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/EditorVideoPage.swift",
-      "kind": "IntegerLiteral",
-      "offset": 20159,
-      "length": 1,
-      "value": "1"
-    },
-    {
-      "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/EditorVideoPage.swift",
-      "kind": "IntegerLiteral",
-      "offset": 20342,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/EditorVideoPage.swift",
       "kind": "BooleanLiteral",
-      "offset": 20614,
+      "offset": 17755,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/EditorVideoPage.swift",
       "kind": "IntegerLiteral",
-      "offset": 21041,
+      "offset": 17795,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/EditorVideoPage.swift",
+      "kind": "BooleanLiteral",
+      "offset": 17830,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/EditorVideoPage.swift",
+      "kind": "BooleanLiteral",
+      "offset": 17863,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/EditorVideoPage.swift",
+      "kind": "IntegerLiteral",
+      "offset": 22841,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/EditorVideoPage.swift",
+      "kind": "IntegerLiteral",
+      "offset": 22880,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/EditorVideoPage.swift",
+      "kind": "IntegerLiteral",
+      "offset": 22917,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/EditorVideoPage.swift",
+      "kind": "IntegerLiteral",
+      "offset": 22957,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/EditorVideoPage.swift",
+      "kind": "IntegerLiteral",
+      "offset": 23140,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/EditorVideoPage.swift",
+      "kind": "BooleanLiteral",
+      "offset": 23412,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/EditorVideoPage.swift",
+      "kind": "IntegerLiteral",
+      "offset": 24012,
       "length": 2,
       "value": "12"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/EditorVideoPage.swift",
       "kind": "FloatLiteral",
-      "offset": 21210,
+      "offset": 24181,
       "length": 3,
       "value": "0.6"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/EditorVideoPage.swift",
       "kind": "IntegerLiteral",
-      "offset": 21245,
+      "offset": 24216,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/EditorVideoPage.swift",
       "kind": "IntegerLiteral",
-      "offset": 21494,
+      "offset": 24465,
       "length": 2,
       "value": "12"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/EditorVideoPage.swift",
       "kind": "IntegerLiteral",
-      "offset": 21552,
+      "offset": 24523,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/EditorVideoPage.swift",
       "kind": "FloatLiteral",
-      "offset": 21562,
+      "offset": 24533,
       "length": 4,
       "value": "0.32"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/EditorVideoPage.swift",
       "kind": "FloatLiteral",
-      "offset": 21574,
+      "offset": 24545,
       "length": 3,
       "value": "0.3"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/EditorVideoPage.swift",
       "kind": "IntegerLiteral",
-      "offset": 21586,
+      "offset": 24557,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/EditorVideoPage.swift",
       "kind": "BooleanLiteral",
-      "offset": 21627,
+      "offset": 24598,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/EditorVideoPage.swift",
       "kind": "FloatLiteral",
-      "offset": 21663,
+      "offset": 24634,
       "length": 4,
       "value": "0.75"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/EditorVideoPage.swift",
       "kind": "BooleanLiteral",
-      "offset": 21689,
+      "offset": 24660,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/EditorVideoPage.swift",
       "kind": "IntegerLiteral",
-      "offset": 21978,
+      "offset": 24949,
       "length": 2,
       "value": "12"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/EditorVideoPage.swift",
       "kind": "FloatLiteral",
-      "offset": 22125,
+      "offset": 25096,
       "length": 3,
       "value": "0.7"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/EditorVideoPage.swift",
       "kind": "IntegerLiteral",
-      "offset": 22161,
+      "offset": 25132,
       "length": 1,
       "value": "9"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/EditorVideoPage.swift",
       "kind": "BooleanLiteral",
-      "offset": 22189,
+      "offset": 25160,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/EditorVideoPage.swift",
       "kind": "IntegerLiteral",
-      "offset": 22212,
+      "offset": 25183,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/EditorVideoPage.swift",
       "kind": "Array",
-      "offset": 22317,
+      "offset": 25288,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/EditorVideoPage.swift",
       "kind": "IntegerLiteral",
-      "offset": 22571,
+      "offset": 25542,
       "length": 2,
       "value": "14"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/EditorVideoPage.swift",
       "kind": "IntegerLiteral",
-      "offset": 22801,
+      "offset": 25772,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/EditorVideoPage.swift",
       "kind": "BooleanLiteral",
-      "offset": 22952,
+      "offset": 25923,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/EditorVideoPage.swift",
       "kind": "IntegerLiteral",
-      "offset": 27329,
+      "offset": 30300,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/EditorVideoPage.swift",
       "kind": "Array",
-      "offset": 37747,
+      "offset": 40718,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/EditorVideoPage.swift",
       "kind": "Array",
-      "offset": 37789,
+      "offset": 40760,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/EditorVideoPage.swift",
       "kind": "IntegerLiteral",
-      "offset": 37829,
+      "offset": 40800,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/EditorVideoPage.swift",
       "kind": "Array",
-      "offset": 38167,
+      "offset": 41138,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/EditorVideoPage.swift",
       "kind": "IntegerLiteral",
-      "offset": 42619,
+      "offset": 45590,
       "length": 2,
       "value": "72"
     },
     {
       "filePath": "\/Users\/mike\/source\/PaidModules\/RNAttachmentKit\/RNAttachmentKit\/ios\/RNAttachmentKit\/EditorVideoPage.swift",
       "kind": "IntegerLiteral",
-      "offset": 42644,
+      "offset": 45615,
       "length": 2,
       "value": "12"
     },

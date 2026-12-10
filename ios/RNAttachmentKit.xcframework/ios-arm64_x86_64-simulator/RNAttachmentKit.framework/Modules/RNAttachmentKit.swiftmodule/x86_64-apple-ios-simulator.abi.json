@@ -66307,6 +66307,13 @@
       },
       {
         "kind": "Import",
+        "name": "CoreGraphics",
+        "printedName": "CoreGraphics",
+        "declKind": "Import",
+        "moduleName": "RNAttachmentKit"
+      },
+      {
+        "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
         "declKind": "Import",
@@ -68412,1589 +68419,1589 @@
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 16663,
+      "offset": 17052,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 21283,
+      "offset": 21672,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 22311,
+      "offset": 22700,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 22433,
+      "offset": 22822,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 22733,
+      "offset": 23122,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 26942,
+      "offset": 27331,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 27936,
+      "offset": 28325,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 29577,
+      "offset": 29966,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 29611,
+      "offset": 30000,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "StringLiteral",
-      "offset": 29717,
+      "offset": 30106,
       "length": 6,
       "value": "\"webp\""
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "StringLiteral",
-      "offset": 29835,
+      "offset": 30224,
       "length": 5,
       "value": "\"All\""
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "StringLiteral",
-      "offset": 29884,
+      "offset": 30273,
       "length": 10,
       "value": "\"Selected\""
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "StringLiteral",
-      "offset": 29935,
+      "offset": 30324,
       "length": 6,
       "value": "\"Done\""
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "StringLiteral",
-      "offset": 29984,
+      "offset": 30373,
       "length": 9,
       "value": "\"Recents\""
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "StringLiteral",
-      "offset": 30078,
+      "offset": 30467,
       "length": 4,
       "value": "\"en\""
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 30397,
+      "offset": 30786,
       "length": 3,
       "value": "236"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 30401,
+      "offset": 30790,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 30413,
+      "offset": 30802,
       "length": 2,
       "value": "73"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 30416,
+      "offset": 30805,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 30427,
+      "offset": 30816,
       "length": 2,
       "value": "38"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 30430,
+      "offset": 30819,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 30442,
+      "offset": 30831,
       "length": 3,
       "value": "1.0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "StringLiteral",
-      "offset": 30628,
+      "offset": 31017,
       "length": 3,
       "value": "\"#\""
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 30713,
+      "offset": 31102,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 30821,
+      "offset": 31210,
       "length": 2,
       "value": "16"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 30827,
+      "offset": 31216,
       "length": 4,
       "value": "0xFF"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 30835,
+      "offset": 31224,
       "length": 5,
       "value": "255.0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 30882,
+      "offset": 31271,
       "length": 1,
       "value": "8"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 30887,
+      "offset": 31276,
       "length": 4,
       "value": "0xFF"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 30895,
+      "offset": 31284,
       "length": 5,
       "value": "255.0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 30947,
+      "offset": 31336,
       "length": 4,
       "value": "0xFF"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 30955,
+      "offset": 31344,
       "length": 5,
       "value": "255.0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 31026,
+      "offset": 31415,
       "length": 3,
       "value": "1.0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "Array",
-      "offset": 31215,
+      "offset": 31604,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 31307,
+      "offset": 31696,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 31350,
+      "offset": 31739,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 31857,
+      "offset": 32246,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 31886,
+      "offset": 32275,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "Array",
-      "offset": 32014,
+      "offset": 32403,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "Dictionary",
-      "offset": 32174,
+      "offset": 32563,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "Dictionary",
-      "offset": 32392,
+      "offset": 32781,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "Array",
-      "offset": 32558,
+      "offset": 32947,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "Array",
-      "offset": 32707,
+      "offset": 33096,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 33133,
+      "offset": 33522,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "Array",
-      "offset": 33191,
+      "offset": 33580,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 33253,
+      "offset": 33642,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 33644,
+      "offset": 34033,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 34109,
+      "offset": 34498,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 34313,
+      "offset": 34702,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 34411,
+      "offset": 34800,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 34450,
+      "offset": 34839,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 34537,
+      "offset": 34926,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 34613,
+      "offset": 35002,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 34659,
+      "offset": 35048,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 35749,
+      "offset": 36138,
       "length": 2,
       "value": "17"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 35974,
+      "offset": 36363,
       "length": 2,
       "value": "11"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "StringLiteral",
-      "offset": 36040,
+      "offset": 36429,
       "length": 14,
       "value": "\"chevron.down\""
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 36168,
+      "offset": 36557,
       "length": 1,
       "value": "6"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 36306,
+      "offset": 36695,
       "length": 1,
       "value": "8"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 36318,
+      "offset": 36707,
       "length": 2,
       "value": "24"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 36330,
+      "offset": 36719,
       "length": 1,
       "value": "8"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 36343,
+      "offset": 36732,
       "length": 2,
       "value": "24"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 36685,
+      "offset": 37074,
       "length": 3,
       "value": "0.5"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 36782,
+      "offset": 37171,
       "length": 3,
       "value": "0.5"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 37096,
+      "offset": 37485,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 37157,
+      "offset": 37546,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 37477,
+      "offset": 37866,
       "length": 2,
       "value": "17"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 37637,
+      "offset": 38026,
       "length": 2,
       "value": "11"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "StringLiteral",
-      "offset": 37707,
+      "offset": 38096,
       "length": 14,
       "value": "\"chevron.down\""
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 37957,
+      "offset": 38346,
       "length": 3,
       "value": "0.5"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 38030,
+      "offset": 38419,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 38039,
+      "offset": 38428,
       "length": 1,
       "value": "6"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 38050,
+      "offset": 38439,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 38060,
+      "offset": 38449,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 38118,
+      "offset": 38507,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 38127,
+      "offset": 38516,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 38138,
+      "offset": 38527,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 38148,
+      "offset": 38537,
       "length": 1,
       "value": "6"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 38208,
+      "offset": 38597,
       "length": 1,
       "value": "8"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 38217,
+      "offset": 38606,
       "length": 2,
       "value": "24"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 38229,
+      "offset": 38618,
       "length": 1,
       "value": "8"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 38239,
+      "offset": 38628,
       "length": 2,
       "value": "24"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 38517,
+      "offset": 38906,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 38578,
+      "offset": 38967,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 39222,
+      "offset": 39611,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 39358,
+      "offset": 39747,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 39431,
+      "offset": 39820,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 39505,
+      "offset": 39894,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 40246,
+      "offset": 40635,
       "length": 2,
       "value": "29"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 40249,
+      "offset": 40638,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 40261,
+      "offset": 40650,
       "length": 2,
       "value": "29"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 40264,
+      "offset": 40653,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 40275,
+      "offset": 40664,
       "length": 2,
       "value": "29"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 40278,
+      "offset": 40667,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 40290,
+      "offset": 40679,
       "length": 3,
       "value": "1.0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 40440,
+      "offset": 40829,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 40672,
+      "offset": 41061,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 40719,
+      "offset": 41108,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 40809,
+      "offset": 41198,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 40835,
+      "offset": 41224,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 41146,
+      "offset": 41535,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 41189,
+      "offset": 41578,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "StringLiteral",
-      "offset": 41418,
+      "offset": 41807,
       "length": 41,
       "value": "\"사진 접근 권한이 필요합니다\""
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 41561,
+      "offset": 41950,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 41621,
+      "offset": 42010,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 41652,
+      "offset": 42041,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 41841,
+      "offset": 42230,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 41900,
+      "offset": 42289,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 41927,
+      "offset": 42316,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 42072,
+      "offset": 42461,
       "length": 1,
       "value": "3"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 42131,
+      "offset": 42520,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 42158,
+      "offset": 42547,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 42318,
+      "offset": 42707,
       "length": 2,
       "value": "16"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 42383,
+      "offset": 42772,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 42415,
+      "offset": 42804,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 42565,
+      "offset": 42954,
       "length": 2,
       "value": "15"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 42684,
+      "offset": 43073,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 42865,
+      "offset": 43254,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 42959,
+      "offset": 43348,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 43010,
+      "offset": 43399,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 43111,
+      "offset": 43500,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 43610,
+      "offset": 43999,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "StringLiteral",
-      "offset": 43746,
+      "offset": 44135,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 44461,
+      "offset": 44850,
       "length": 2,
       "value": "19"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 44498,
+      "offset": 44887,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 44531,
+      "offset": 44920,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 44681,
+      "offset": 45070,
       "length": 2,
       "value": "16"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "StringLiteral",
-      "offset": 44754,
+      "offset": 45143,
       "length": 11,
       "value": "\"checkmark\""
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 44825,
+      "offset": 45214,
       "length": 2,
       "value": "13"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "StringLiteral",
-      "offset": 44968,
+      "offset": 45357,
       "length": 4,
       "value": "\" 1\""
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 45096,
+      "offset": 45485,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 45105,
+      "offset": 45494,
       "length": 2,
       "value": "14"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 45117,
+      "offset": 45506,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 45127,
+      "offset": 45516,
       "length": 2,
       "value": "14"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 45179,
+      "offset": 45568,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 45188,
+      "offset": 45577,
       "length": 2,
       "value": "-4"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 45200,
+      "offset": 45589,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 45210,
+      "offset": 45599,
       "length": 1,
       "value": "4"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 45278,
+      "offset": 45667,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 45337,
+      "offset": 45726,
       "length": 2,
       "value": "38"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 45352,
+      "offset": 45741,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 45422,
+      "offset": 45811,
       "length": 2,
       "value": "38"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 45437,
+      "offset": 45826,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "StringLiteral",
-      "offset": 45768,
+      "offset": 46157,
       "length": 25,
       "value": "\"99 \""
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "StringLiteral",
-      "offset": 45792,
+      "offset": 46181,
       "length": 32,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 45919,
+      "offset": 46308,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 46436,
+      "offset": 46825,
       "length": 2,
       "value": "12"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 46657,
+      "offset": 47046,
       "length": 2,
       "value": "12"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 46955,
+      "offset": 47344,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 47012,
+      "offset": 47401,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "StringLiteral",
-      "offset": 47393,
+      "offset": 47782,
       "length": 24,
       "value": "\"0 \""
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "StringLiteral",
-      "offset": 47416,
+      "offset": 47805,
       "length": 19,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 47433,
+      "offset": 47822,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 47522,
+      "offset": 47911,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 47726,
+      "offset": 48115,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 47805,
+      "offset": 48194,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 47884,
+      "offset": 48273,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 48531,
+      "offset": 48920,
       "length": 2,
       "value": "44"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 48751,
+      "offset": 49140,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 48820,
+      "offset": 49209,
       "length": 3,
       "value": "0.8"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 48828,
+      "offset": 49217,
       "length": 3,
       "value": "0.8"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 58219,
+      "offset": 58608,
       "length": 2,
       "value": "29"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 58222,
+      "offset": 58611,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 58234,
+      "offset": 58623,
       "length": 2,
       "value": "29"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 58237,
+      "offset": 58626,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 58248,
+      "offset": 58637,
       "length": 2,
       "value": "29"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 58251,
+      "offset": 58640,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 58263,
+      "offset": 58652,
       "length": 3,
       "value": "1.0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 59895,
+      "offset": 60284,
       "length": 2,
       "value": "-8"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 60986,
+      "offset": 61375,
       "length": 2,
       "value": "40"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 61085,
+      "offset": 61474,
       "length": 3,
       "value": "-40"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 61248,
+      "offset": 61637,
       "length": 2,
       "value": "-4"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 61356,
+      "offset": 61745,
       "length": 1,
       "value": "8"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 61540,
+      "offset": 61929,
       "length": 1,
       "value": "8"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 61576,
+      "offset": 61965,
       "length": 2,
       "value": "-8"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 61648,
+      "offset": 62037,
       "length": 1,
       "value": "4"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 61821,
+      "offset": 62210,
       "length": 2,
       "value": "-3"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 61925,
+      "offset": 62314,
       "length": 1,
       "value": "6"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 61997,
+      "offset": 62386,
       "length": 2,
       "value": "50"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 62241,
+      "offset": 62630,
       "length": 3,
       "value": "100"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 62320,
+      "offset": 62709,
       "length": 2,
       "value": "36"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 62439,
+      "offset": 62828,
       "length": 2,
       "value": "16"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 62547,
+      "offset": 62936,
       "length": 3,
       "value": "-16"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 62646,
+      "offset": 63035,
       "length": 1,
       "value": "8"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 62749,
+      "offset": 63138,
       "length": 2,
       "value": "-8"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 63413,
+      "offset": 63802,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 69882,
+      "offset": 70271,
       "length": 2,
       "value": "29"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 69885,
+      "offset": 70274,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 69897,
+      "offset": 70286,
       "length": 2,
       "value": "29"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 69900,
+      "offset": 70289,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 69911,
+      "offset": 70300,
       "length": 2,
       "value": "29"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 69914,
+      "offset": 70303,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 69926,
+      "offset": 70315,
       "length": 3,
       "value": "1.0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 70652,
+      "offset": 71041,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 70716,
+      "offset": 71105,
       "length": 4,
       "value": "0.95"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 70729,
+      "offset": 71118,
       "length": 3,
       "value": "1.0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 70785,
+      "offset": 71174,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 70795,
+      "offset": 71184,
       "length": 3,
       "value": "122"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 70799,
+      "offset": 71188,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 70810,
+      "offset": 71199,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 70820,
+      "offset": 71209,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 82231,
+      "offset": 82620,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 82334,
+      "offset": 82723,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 105906,
+      "offset": 106304,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 113012,
+      "offset": 113410,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 145080,
+      "offset": 145487,
       "length": 3,
       "value": "0.4"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 145106,
+      "offset": 145513,
       "length": 3,
       "value": "0.0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 154815,
+      "offset": 155222,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 155437,
+      "offset": 155844,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 157592,
+      "offset": 157999,
       "length": 3,
       "value": "0.3"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 157634,
+      "offset": 158041,
       "length": 4,
       "value": "0.25"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 158025,
+      "offset": 158432,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 159059,
+      "offset": 159466,
       "length": 3,
       "value": "0.3"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 160242,
+      "offset": 160649,
       "length": 4,
       "value": "0.25"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 160268,
+      "offset": 160675,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 163316,
+      "offset": 163723,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 164076,
+      "offset": 164483,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 165473,
+      "offset": 165880,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 165519,
+      "offset": 165926,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 165569,
+      "offset": 165976,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 165615,
+      "offset": 166022,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 165702,
+      "offset": 166109,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 165758,
+      "offset": 166165,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 165811,
+      "offset": 166218,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 168918,
+      "offset": 169573,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 170980,
+      "offset": 173221,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GalleryViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 187881,
+      "offset": 190122,
       "length": 5,
       "value": "0.967"
     },
@@ -96555,6 +96562,48 @@
       "offset": 1974,
       "length": 1,
       "value": "1"
+    },
+    {
+      "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GallerySheetScrollRule.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2060,
+      "length": 2,
+      "value": "20"
+    },
+    {
+      "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GallerySheetScrollRule.swift",
+      "kind": "FloatLiteral",
+      "offset": 2103,
+      "length": 3,
+      "value": "0.4"
+    },
+    {
+      "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GallerySheetScrollRule.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2148,
+      "length": 2,
+      "value": "16"
+    },
+    {
+      "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GallerySheetScrollRule.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2248,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GallerySheetScrollRule.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2251,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/nereid\/ios\/RNAttachmentKit\/GallerySheetScrollRule.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2265,
+      "length": 1,
+      "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/Library\/Developer\/Xcode\/DerivedData\/RNAttachmentKit-cmatsipcnptrkrgvufgbeancdrmb\/Build\/Intermediates.noindex\/ArchiveIntermediates\/RNAttachmentKit\/IntermediateBuildFilesPath\/RNAttachmentKit.build\/Release-iphonesimulator\/RNAttachmentKit.build\/DerivedSources\/GeneratedAssetSymbols.swift",

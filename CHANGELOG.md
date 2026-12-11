@@ -1,8 +1,16 @@
 # Changelog
 
+## 1.5.8 — 2026-12-11
+
+- Video editor trim strip (iOS + Android): long-press inside the range, then drag, to move through frames.
+  - A quick grab and drag still moves the whole range.
+  - Frame mode gives a haptic tick, a highlighted playhead and a time chip.
+  - The preview follows the finger live, stays within the range, and plays from where you release.
+- No API changes.
+
 ## 1.5.7 — 2026-12-11
 
-- Same as 1.5.6 below. 1.5.6 was never published: its npm run was cancelled because that Dist commit carried another branch's binaries by mistake, and npm does not allow the version number to be reused.
+- Same as 1.5.6 below, built correctly. **Do not use the npm package 1.5.6.** Its Dist commit (7b5abc5) picked up another branch's uncommitted binaries by mistake: it is missing the trim strip fix and contains unreleased viewer code. Its publish run was cancelled, but npm finished the staged publish anyway.
 
 ## 1.5.6 — 2026-12-11
 

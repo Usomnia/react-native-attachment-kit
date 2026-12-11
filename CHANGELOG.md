@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.5.14 — 2026-12-11
+
+- On Android, opening a feed video keeps the feed frame visible until the original video is playing at the correct aspect ratio. The opening zoom can continue briefly while the decoder prepares, then the feed frame fades out over the video.
+
 ## 1.5.10 — 2026-12-11
 
 - The iOS feed viewer now requests eight seconds of forward buffer when preparing a remote video at the feed position. AVPlayer chooses when streaming can start. A locally cached original can still play immediately during the opening zoom.

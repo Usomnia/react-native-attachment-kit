@@ -436,6 +436,7 @@ public enum LicenseGate {
   @_Concurrency::MainActor @preconcurrency public static var shareSelection: (([Swift::String : Any]) -> Swift::Void)?
   @objc deinit
   @_Concurrency::MainActor @preconcurrency public var onPageChanged: ((Swift::Int) -> Swift::Void)?
+  @_Concurrency::MainActor @preconcurrency public var prepareOpeningVideo: Swift::Bool
   @_Concurrency::MainActor @preconcurrency public var openingVideoFrame: UIKit::UIImage?
   @_Concurrency::MainActor @preconcurrency public var loopVideos: Swift::Bool
   @_Concurrency::MainActor @preconcurrency public var videos: [RNAttachmentKit::ViewerVideoItem?]

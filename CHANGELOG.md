@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.5.7 — 2026-12-11
+
+- Same as 1.5.6 below. 1.5.6 was never published: its npm run was cancelled because that Dist commit carried another branch's binaries by mistake, and npm does not allow the version number to be reused.
+
 ## 1.5.6 — 2026-12-11
 
 - Video editor trim strip (iOS + Android): the frame thumbnails no longer stay empty or black.

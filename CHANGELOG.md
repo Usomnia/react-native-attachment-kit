@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.5.10 — 2026-12-11
+
+- The iOS feed viewer now requests eight seconds of forward buffer when preparing a remote video at the feed position. AVPlayer chooses when streaming can start. A locally cached original can still play immediately during the opening zoom.
+- An Android viewer opened from a remote feed video also buffers eight seconds for playback or rebuffering. Short videos can start when the remaining data is available.
+
 ## 1.5.8 — 2026-12-11
 
 - Video editor trim strip (iOS + Android): long-press inside the range, then drag, to move through frames.

@@ -20414,6 +20414,94 @@
           },
           {
             "kind": "Var",
+            "name": "prepareOpeningVideo",
+            "printedName": "prepareOpeningVideo",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:15RNAttachmentKit31RemoteImageViewerViewControllerC19prepareOpeningVideoSbvp",
+            "mangledName": "$s15RNAttachmentKit31RemoteImageViewerViewControllerC19prepareOpeningVideoSbvp",
+            "moduleName": "RNAttachmentKit",
+            "declAttributes": [
+              "HasInitialValue",
+              "Preconcurrency",
+              "Custom",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15RNAttachmentKit31RemoteImageViewerViewControllerC19prepareOpeningVideoSbvg",
+                "mangledName": "$s15RNAttachmentKit31RemoteImageViewerViewControllerC19prepareOpeningVideoSbvg",
+                "moduleName": "RNAttachmentKit",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15RNAttachmentKit31RemoteImageViewerViewControllerC19prepareOpeningVideoSbvs",
+                "mangledName": "$s15RNAttachmentKit31RemoteImageViewerViewControllerC19prepareOpeningVideoSbvs",
+                "moduleName": "RNAttachmentKit",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15RNAttachmentKit31RemoteImageViewerViewControllerC19prepareOpeningVideoSbvM",
+                "mangledName": "$s15RNAttachmentKit31RemoteImageViewerViewControllerC19prepareOpeningVideoSbvM",
+                "moduleName": "RNAttachmentKit",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
             "name": "openingVideoFrame",
             "printedName": "openingVideoFrame",
             "children": [
@@ -76977,917 +77065,931 @@
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 14693,
+      "offset": 14626,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 14672,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 14782,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "Array",
-      "offset": 14743,
+      "offset": 14832,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 14891,
+      "offset": 14980,
       "length": 2,
       "value": "-1"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 15260,
+      "offset": 15349,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "Dictionary",
-      "offset": 15803,
+      "offset": 15892,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 16181,
+      "offset": 16270,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 16358,
+      "offset": 16447,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 16687,
+      "offset": 16776,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 16915,
+      "offset": 17004,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 17001,
+      "offset": 17090,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 17305,
+      "offset": 17394,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 17340,
+      "offset": 17429,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 17354,
+      "offset": 17443,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 17371,
+      "offset": 17460,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 17711,
+      "offset": 17800,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 17867,
+      "offset": 17956,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 17903,
+      "offset": 17992,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 18172,
+      "offset": 18261,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 18440,
+      "offset": 18529,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 18929,
+      "offset": 19018,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 19046,
+      "offset": 19135,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 19627,
+      "offset": 19716,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 19778,
+      "offset": 19867,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 19882,
+      "offset": 19971,
       "length": 2,
       "value": "16"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 19885,
+      "offset": 19974,
       "length": 5,
       "value": "255.0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 19899,
+      "offset": 19988,
       "length": 3,
       "value": "185"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 19903,
+      "offset": 19992,
       "length": 5,
       "value": "255.0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 19916,
+      "offset": 20005,
       "length": 3,
       "value": "129"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 19920,
+      "offset": 20009,
       "length": 5,
       "value": "255.0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 19934,
+      "offset": 20023,
       "length": 3,
       "value": "1.0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "StringLiteral",
-      "offset": 19977,
+      "offset": 20066,
       "length": 4,
       "value": "\"en\""
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 21991,
+      "offset": 22080,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 23361,
+      "offset": 23450,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 23507,
+      "offset": 23596,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "Array",
-      "offset": 24730,
+      "offset": 24819,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 26724,
+      "offset": 26813,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "Array",
-      "offset": 27125,
+      "offset": 27214,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "Dictionary",
-      "offset": 28584,
+      "offset": 28673,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "Array",
-      "offset": 28687,
+      "offset": 28776,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "Dictionary",
-      "offset": 28735,
+      "offset": 28824,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 28895,
+      "offset": 28984,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 29161,
+      "offset": 29250,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 29198,
+      "offset": 29287,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "Array",
-      "offset": 29370,
+      "offset": 29459,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "Array",
-      "offset": 29414,
+      "offset": 29503,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 34832,
+      "offset": 34921,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 34867,
+      "offset": 34956,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 34916,
+      "offset": 35005,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 35101,
+      "offset": 35190,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 35259,
+      "offset": 35348,
       "length": 3,
       "value": "0.8"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 35299,
+      "offset": 35388,
       "length": 3,
       "value": "0.8"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 35391,
+      "offset": 35480,
       "length": 3,
       "value": "0.8"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 35579,
+      "offset": 35668,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 36351,
+      "offset": 36440,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 36489,
+      "offset": 36578,
       "length": 2,
       "value": "15"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 37017,
+      "offset": 37106,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 38376,
+      "offset": 38465,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 38725,
+      "offset": 38814,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 38883,
+      "offset": 38972,
       "length": 3,
       "value": "0.8"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 38923,
+      "offset": 39012,
       "length": 3,
       "value": "0.8"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 39015,
+      "offset": 39104,
       "length": 3,
       "value": "0.8"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 39256,
+      "offset": 39345,
       "length": 2,
       "value": "50"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 39268,
+      "offset": 39357,
       "length": 2,
       "value": "65"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 39313,
+      "offset": 39402,
       "length": 1,
       "value": "8"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 39351,
+      "offset": 39440,
       "length": 1,
       "value": "8"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 39401,
+      "offset": 39490,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 39410,
+      "offset": 39499,
       "length": 2,
       "value": "16"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 39422,
+      "offset": 39511,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 39432,
+      "offset": 39521,
       "length": 2,
       "value": "16"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 39578,
+      "offset": 39667,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 39664,
+      "offset": 39753,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "StringLiteral",
-      "offset": 39794,
+      "offset": 39883,
       "length": 15,
       "value": "\"ThumbnailCell\""
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 39978,
+      "offset": 40067,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 40035,
+      "offset": 40124,
       "length": 1,
       "value": "6"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "StringLiteral",
-      "offset": 40200,
+      "offset": 40289,
       "length": 20,
       "value": "\"photo.on.rectangle\""
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 40407,
+      "offset": 40496,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 40648,
+      "offset": 40737,
       "length": 2,
       "value": "14"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 41185,
+      "offset": 41274,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 42163,
+      "offset": 42252,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 44945,
+      "offset": 45398,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "StringLiteral",
-      "offset": 46518,
+      "offset": 46971,
       "length": 29,
       "value": "\"setStatusBarStyle:animated:\""
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 46783,
+      "offset": 47236,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "Dictionary",
-      "offset": 60886,
+      "offset": 61339,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 60926,
+      "offset": 61379,
       "length": 1,
       "value": "3"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 63122,
+      "offset": 63575,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 66876,
+      "offset": 67329,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 88434,
+      "offset": 88887,
       "length": 2,
       "value": "20"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 89143,
+      "offset": 89596,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 90060,
+      "offset": 90513,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 111996,
+      "offset": 112449,
       "length": 1,
       "value": "8"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 112005,
+      "offset": 112458,
       "length": 2,
       "value": "16"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 112017,
+      "offset": 112470,
       "length": 1,
       "value": "8"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 112027,
+      "offset": 112480,
       "length": 2,
       "value": "16"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 112762,
+      "offset": 113215,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 112851,
+      "offset": 113304,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 112895,
+      "offset": 113348,
       "length": 1,
       "value": "4"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 113214,
+      "offset": 113667,
       "length": 4,
       "value": "0.08"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 113227,
+      "offset": 113680,
       "length": 3,
       "value": "1.0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 113249,
+      "offset": 113702,
       "length": 3,
       "value": "0.9"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 113261,
+      "offset": 113714,
       "length": 3,
       "value": "1.0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 113389,
+      "offset": 113842,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 113440,
+      "offset": 113893,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 113674,
+      "offset": 114127,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 113724,
+      "offset": 114177,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 113783,
+      "offset": 114236,
       "length": 2,
       "value": "16"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 113786,
+      "offset": 114239,
       "length": 5,
       "value": "255.0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 113800,
+      "offset": 114253,
       "length": 3,
       "value": "185"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 113804,
+      "offset": 114257,
       "length": 5,
       "value": "255.0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 113817,
+      "offset": 114270,
       "length": 3,
       "value": "129"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 113821,
+      "offset": 114274,
       "length": 5,
       "value": "255.0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 113835,
+      "offset": 114288,
       "length": 3,
       "value": "1.0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 113893,
+      "offset": 114346,
       "length": 1,
       "value": "6"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 113930,
+      "offset": 114383,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 114115,
+      "offset": 114568,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 114212,
+      "offset": 114665,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 114311,
+      "offset": 114764,
       "length": 2,
       "value": "-2"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 114407,
+      "offset": 114860,
       "length": 2,
       "value": "-2"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 120027,
+      "offset": 120480,
       "length": 2,
       "value": "16"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 120030,
+      "offset": 120483,
       "length": 5,
       "value": "255.0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 120044,
+      "offset": 120497,
       "length": 3,
       "value": "185"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 120048,
+      "offset": 120501,
       "length": 5,
       "value": "255.0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 120061,
+      "offset": 120514,
       "length": 3,
       "value": "129"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 120065,
+      "offset": 120518,
       "length": 5,
       "value": "255.0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 120079,
+      "offset": 120532,
       "length": 3,
       "value": "1.0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 120679,
+      "offset": 121132,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 125726,
+      "offset": 126179,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 125936,
+      "offset": 126389,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 135413,
+      "offset": 135866,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 140377,
+      "offset": 140830,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "Dictionary",
-      "offset": 177074,
+      "offset": 178191,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/RemoteImageViewerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 187708,
+      "offset": 188825,
       "length": 4,
       "value": "true"
     },
@@ -81653,308 +81755,315 @@
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/ViewerVideoSupport.swift",
       "kind": "BooleanLiteral",
-      "offset": 27634,
+      "offset": 27637,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/ViewerVideoSupport.swift",
       "kind": "BooleanLiteral",
-      "offset": 27889,
+      "offset": 27664,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/ViewerVideoSupport.swift",
+      "kind": "BooleanLiteral",
+      "offset": 27919,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/ViewerVideoSupport.swift",
       "kind": "FloatLiteral",
-      "offset": 30549,
+      "offset": 30579,
       "length": 3,
       "value": "1.5"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/ViewerVideoSupport.swift",
       "kind": "FloatLiteral",
-      "offset": 30593,
+      "offset": 30623,
       "length": 3,
       "value": "1.0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/ViewerVideoSupport.swift",
       "kind": "IntegerLiteral",
-      "offset": 30599,
+      "offset": 30629,
       "length": 2,
       "value": "60"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/ViewerVideoSupport.swift",
       "kind": "BooleanLiteral",
-      "offset": 30612,
+      "offset": 30642,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/ViewerVideoSupport.swift",
       "kind": "FloatLiteral",
-      "offset": 30938,
+      "offset": 30968,
       "length": 4,
       "value": "0.05"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/ViewerVideoSupport.swift",
       "kind": "IntegerLiteral",
-      "offset": 31010,
+      "offset": 31040,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/ViewerVideoSupport.swift",
       "kind": "BooleanLiteral",
-      "offset": 31186,
+      "offset": 31216,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/ViewerVideoSupport.swift",
       "kind": "StringLiteral",
-      "offset": 34262,
+      "offset": 34498,
       "length": 32,
       "value": "\"RNAttachmentKit.viewerVideoHDR\""
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/ViewerVideoSupport.swift",
       "kind": "BooleanLiteral",
-      "offset": 35190,
+      "offset": 35426,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/ViewerVideoSupport.swift",
       "kind": "FloatLiteral",
-      "offset": 36951,
+      "offset": 37187,
       "length": 3,
       "value": "0.1"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/ViewerVideoSupport.swift",
       "kind": "IntegerLiteral",
-      "offset": 36963,
+      "offset": 37199,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/ViewerVideoSupport.swift",
       "kind": "BooleanLiteral",
-      "offset": 37659,
+      "offset": 37895,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/ViewerVideoSupport.swift",
       "kind": "BooleanLiteral",
-      "offset": 39365,
+      "offset": 39601,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/ViewerVideoSupport.swift",
       "kind": "FloatLiteral",
-      "offset": 41103,
+      "offset": 41339,
       "length": 4,
       "value": "0.75"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/ViewerVideoSupport.swift",
       "kind": "IntegerLiteral",
-      "offset": 41110,
+      "offset": 41346,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/ViewerVideoSupport.swift",
       "kind": "StringLiteral",
-      "offset": 41177,
+      "offset": 41413,
       "length": 12,
       "value": "\"pause.fill\""
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/ViewerVideoSupport.swift",
       "kind": "IntegerLiteral",
-      "offset": 41249,
+      "offset": 41485,
       "length": 2,
       "value": "26"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/ViewerVideoSupport.swift",
       "kind": "StringLiteral",
-      "offset": 41324,
+      "offset": 41560,
       "length": 11,
       "value": "\"play.fill\""
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/ViewerVideoSupport.swift",
       "kind": "IntegerLiteral",
-      "offset": 41395,
+      "offset": 41631,
       "length": 2,
       "value": "26"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/ViewerVideoSupport.swift",
       "kind": "IntegerLiteral",
-      "offset": 42090,
+      "offset": 42326,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/ViewerVideoSupport.swift",
       "kind": "BooleanLiteral",
-      "offset": 42507,
+      "offset": 42743,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/ViewerVideoSupport.swift",
       "kind": "IntegerLiteral",
-      "offset": 43872,
+      "offset": 44108,
       "length": 2,
       "value": "22"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/ViewerVideoSupport.swift",
       "kind": "IntegerLiteral",
-      "offset": 45980,
+      "offset": 46216,
       "length": 2,
       "value": "22"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/ViewerVideoSupport.swift",
       "kind": "IntegerLiteral",
-      "offset": 47454,
+      "offset": 47690,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/ViewerVideoSupport.swift",
       "kind": "IntegerLiteral",
-      "offset": 52031,
+      "offset": 52267,
       "length": 2,
       "value": "22"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/ViewerVideoSupport.swift",
       "kind": "BooleanLiteral",
-      "offset": 52647,
+      "offset": 52883,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/ViewerVideoSupport.swift",
       "kind": "BooleanLiteral",
-      "offset": 52989,
+      "offset": 53225,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/ViewerVideoSupport.swift",
       "kind": "BooleanLiteral",
-      "offset": 53026,
+      "offset": 53262,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/ViewerVideoSupport.swift",
       "kind": "BooleanLiteral",
-      "offset": 53067,
+      "offset": 53303,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/ViewerVideoSupport.swift",
       "kind": "IntegerLiteral",
-      "offset": 53108,
+      "offset": 53344,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/ViewerVideoSupport.swift",
       "kind": "IntegerLiteral",
-      "offset": 53141,
+      "offset": 53377,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/ViewerVideoSupport.swift",
       "kind": "Array",
-      "offset": 53214,
+      "offset": 53450,
       "length": 16,
       "value": "[0.5, 1, 1.5, 2]"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/ViewerVideoSupport.swift",
       "kind": "IntegerLiteral",
-      "offset": 53364,
+      "offset": 53600,
       "length": 2,
       "value": "16"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/ViewerVideoSupport.swift",
       "kind": "IntegerLiteral",
-      "offset": 53615,
+      "offset": 53851,
       "length": 2,
       "value": "16"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/ViewerVideoSupport.swift",
       "kind": "IntegerLiteral",
-      "offset": 53818,
+      "offset": 54054,
       "length": 2,
       "value": "16"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/ViewerVideoSupport.swift",
       "kind": "IntegerLiteral",
-      "offset": 60908,
+      "offset": 61144,
       "length": 2,
       "value": "-1"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/ViewerVideoSupport.swift",
       "kind": "IntegerLiteral",
-      "offset": 60945,
+      "offset": 61181,
       "length": 2,
       "value": "-1"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/ViewerVideoSupport.swift",
       "kind": "IntegerLiteral",
-      "offset": 61150,
+      "offset": 61386,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/ViewerVideoSupport.swift",
       "kind": "BooleanLiteral",
-      "offset": 65984,
+      "offset": 66220,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/ViewerVideoSupport.swift",
       "kind": "BooleanLiteral",
-      "offset": 66019,
+      "offset": 66255,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/ViewerVideoSupport.swift",
       "kind": "BooleanLiteral",
-      "offset": 66058,
+      "offset": 66294,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/mike\/orca\/workspaces\/RNAttachmentKit\/feed-video-continuity\/ios\/RNAttachmentKit\/ViewerVideoSupport.swift",
       "kind": "BooleanLiteral",
-      "offset": 66130,
+      "offset": 66366,
       "length": 5,
       "value": "false"
     },
@@ -97037,70 +97146,70 @@
       "value": "1"
     },
     {
-      "filePath": "\/tmp\/knifefish-kit-sim\/Build\/Intermediates.noindex\/ArchiveIntermediates\/RNAttachmentKit\/IntermediateBuildFilesPath\/RNAttachmentKit.build\/Release-iphonesimulator\/RNAttachmentKit.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/mike\/Library\/Developer\/Xcode\/DerivedData\/RNAttachmentKit-gvqbimrmiaqhmvekcdemzlkhnaer\/Build\/Intermediates.noindex\/ArchiveIntermediates\/RNAttachmentKit\/IntermediateBuildFilesPath\/RNAttachmentKit.build\/Release-iphonesimulator\/RNAttachmentKit.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 726,
       "length": 9,
       "value": "\"ic_back\""
     },
     {
-      "filePath": "\/tmp\/knifefish-kit-sim\/Build\/Intermediates.noindex\/ArchiveIntermediates\/RNAttachmentKit\/IntermediateBuildFilesPath\/RNAttachmentKit.build\/Release-iphonesimulator\/RNAttachmentKit.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/mike\/Library\/Developer\/Xcode\/DerivedData\/RNAttachmentKit-gvqbimrmiaqhmvekcdemzlkhnaer\/Build\/Intermediates.noindex\/ArchiveIntermediates\/RNAttachmentKit\/IntermediateBuildFilesPath\/RNAttachmentKit.build\/Release-iphonesimulator\/RNAttachmentKit.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 877,
       "length": 19,
       "value": "\"ic_drawing_delete\""
     },
     {
-      "filePath": "\/tmp\/knifefish-kit-sim\/Build\/Intermediates.noindex\/ArchiveIntermediates\/RNAttachmentKit\/IntermediateBuildFilesPath\/RNAttachmentKit.build\/Release-iphonesimulator\/RNAttachmentKit.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/mike\/Library\/Developer\/Xcode\/DerivedData\/RNAttachmentKit-gvqbimrmiaqhmvekcdemzlkhnaer\/Build\/Intermediates.noindex\/ArchiveIntermediates\/RNAttachmentKit\/IntermediateBuildFilesPath\/RNAttachmentKit.build\/Release-iphonesimulator\/RNAttachmentKit.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 1040,
       "length": 20,
       "value": "\"ic_drawing_forward\""
     },
     {
-      "filePath": "\/tmp\/knifefish-kit-sim\/Build\/Intermediates.noindex\/ArchiveIntermediates\/RNAttachmentKit\/IntermediateBuildFilesPath\/RNAttachmentKit.build\/Release-iphonesimulator\/RNAttachmentKit.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/mike\/Library\/Developer\/Xcode\/DerivedData\/RNAttachmentKit-gvqbimrmiaqhmvekcdemzlkhnaer\/Build\/Intermediates.noindex\/ArchiveIntermediates\/RNAttachmentKit\/IntermediateBuildFilesPath\/RNAttachmentKit.build\/Release-iphonesimulator\/RNAttachmentKit.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 1202,
       "length": 19,
       "value": "\"ic_drawing_reward\""
     },
     {
-      "filePath": "\/tmp\/knifefish-kit-sim\/Build\/Intermediates.noindex\/ArchiveIntermediates\/RNAttachmentKit\/IntermediateBuildFilesPath\/RNAttachmentKit.build\/Release-iphonesimulator\/RNAttachmentKit.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/mike\/Library\/Developer\/Xcode\/DerivedData\/RNAttachmentKit-gvqbimrmiaqhmvekcdemzlkhnaer\/Build\/Intermediates.noindex\/ArchiveIntermediates\/RNAttachmentKit\/IntermediateBuildFilesPath\/RNAttachmentKit.build\/Release-iphonesimulator\/RNAttachmentKit.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 1357,
       "length": 16,
       "value": "\"ic_editor_crop\""
     },
     {
-      "filePath": "\/tmp\/knifefish-kit-sim\/Build\/Intermediates.noindex\/ArchiveIntermediates\/RNAttachmentKit\/IntermediateBuildFilesPath\/RNAttachmentKit.build\/Release-iphonesimulator\/RNAttachmentKit.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/mike\/Library\/Developer\/Xcode\/DerivedData\/RNAttachmentKit-gvqbimrmiaqhmvekcdemzlkhnaer\/Build\/Intermediates.noindex\/ArchiveIntermediates\/RNAttachmentKit\/IntermediateBuildFilesPath\/RNAttachmentKit.build\/Release-iphonesimulator\/RNAttachmentKit.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 1515,
       "length": 19,
       "value": "\"ic_editor_drawing\""
     },
     {
-      "filePath": "\/tmp\/knifefish-kit-sim\/Build\/Intermediates.noindex\/ArchiveIntermediates\/RNAttachmentKit\/IntermediateBuildFilesPath\/RNAttachmentKit.build\/Release-iphonesimulator\/RNAttachmentKit.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/mike\/Library\/Developer\/Xcode\/DerivedData\/RNAttachmentKit-gvqbimrmiaqhmvekcdemzlkhnaer\/Build\/Intermediates.noindex\/ArchiveIntermediates\/RNAttachmentKit\/IntermediateBuildFilesPath\/RNAttachmentKit.build\/Release-iphonesimulator\/RNAttachmentKit.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 1674,
       "length": 18,
       "value": "\"ic_editor_effect\""
     },
     {
-      "filePath": "\/tmp\/knifefish-kit-sim\/Build\/Intermediates.noindex\/ArchiveIntermediates\/RNAttachmentKit\/IntermediateBuildFilesPath\/RNAttachmentKit.build\/Release-iphonesimulator\/RNAttachmentKit.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/mike\/Library\/Developer\/Xcode\/DerivedData\/RNAttachmentKit-gvqbimrmiaqhmvekcdemzlkhnaer\/Build\/Intermediates.noindex\/ArchiveIntermediates\/RNAttachmentKit\/IntermediateBuildFilesPath\/RNAttachmentKit.build\/Release-iphonesimulator\/RNAttachmentKit.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 1830,
       "length": 17,
       "value": "\"ic_editor_emoji\""
     },
     {
-      "filePath": "\/tmp\/knifefish-kit-sim\/Build\/Intermediates.noindex\/ArchiveIntermediates\/RNAttachmentKit\/IntermediateBuildFilesPath\/RNAttachmentKit.build\/Release-iphonesimulator\/RNAttachmentKit.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/mike\/Library\/Developer\/Xcode\/DerivedData\/RNAttachmentKit-gvqbimrmiaqhmvekcdemzlkhnaer\/Build\/Intermediates.noindex\/ArchiveIntermediates\/RNAttachmentKit\/IntermediateBuildFilesPath\/RNAttachmentKit.build\/Release-iphonesimulator\/RNAttachmentKit.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 1983,
       "length": 16,
       "value": "\"ic_editor_text\""
     },
     {
-      "filePath": "\/tmp\/knifefish-kit-sim\/Build\/Intermediates.noindex\/ArchiveIntermediates\/RNAttachmentKit\/IntermediateBuildFilesPath\/RNAttachmentKit.build\/Release-iphonesimulator\/RNAttachmentKit.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/mike\/Library\/Developer\/Xcode\/DerivedData\/RNAttachmentKit-gvqbimrmiaqhmvekcdemzlkhnaer\/Build\/Intermediates.noindex\/ArchiveIntermediates\/RNAttachmentKit\/IntermediateBuildFilesPath\/RNAttachmentKit.build\/Release-iphonesimulator\/RNAttachmentKit.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 2130,
       "length": 13,

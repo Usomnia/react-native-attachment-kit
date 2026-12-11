@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.5.6 — 2026-12-11
+
+- Video editor trim strip (iOS + Android): the frame thumbnails no longer stay empty or black.
+  - The strip shows the library poster first, then fills each slot as its frame decodes.
+  - Missing slots retry, and decoded slots are kept when you swipe between pages.
+  - Earlier, one failed load (for example an iCloud original that was not downloaded) left the strip black until the editor closed.
+- No API changes.
+
 ## 1.5.5 — 2026-12-10
 
 - The iOS viewer and Android overlay support optional `loopVideos` playback and resume each video when revisiting its page.

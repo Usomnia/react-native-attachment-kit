@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.5.15 — 2026-12-12
+
+- Remove redundant top padding from the Android photo picker header so the close and AI buttons fit inside the row’s drawable area. Keep the existing button alignment and top-edge fade.
+
 ## 1.5.14 — 2026-12-11
 
 - On Android, opening a feed video keeps the feed frame visible until the original video is playing at the correct aspect ratio. The opening zoom can continue briefly while the decoder prepares, then the feed frame fades out over the video.

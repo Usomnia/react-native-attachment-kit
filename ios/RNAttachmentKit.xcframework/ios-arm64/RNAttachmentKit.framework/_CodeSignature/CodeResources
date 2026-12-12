@@ -30,7 +30,7 @@
 		</data>
 		<key>Modules/RNAttachmentKit.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		+Zfo1jLC/2Q6x5scqM+o7jRevE0=
+		uWVyoIeNHAotQq4ZvCDGHxc1WC8=
 		</data>
 		<key>Modules/RNAttachmentKit.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
@@ -46,7 +46,7 @@
 		</data>
 		<key>Modules/RNAttachmentKit.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		xok4ePxcLk+T0lPhNYbrObinMHc=
+		8ynFU7/T6gS8uobM9+bGInWeanI=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -242,7 +242,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			hD9Rcv9CkPT+GSFdH9Dk/nu5/GzchT68dOd/W28BI8k=
+			NvgSZVCauI43vGCCn2V13y4TgE3rjOhoI6HcGQRY+sg=
 			</data>
 		</dict>
 		<key>Modules/RNAttachmentKit.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
@@ -270,7 +270,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			YHS5krLsQ/Z5Bl3tg4EcAbPx3caVYpj2QJ9XqFDIgb0=
+			1xELlQbxxy9XbsopVpSiE0vNhAPkK9IkGEly9KOeZAc=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
